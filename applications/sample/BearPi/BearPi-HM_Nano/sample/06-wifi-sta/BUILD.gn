@@ -1,0 +1,10 @@
+static_library("wificonnect") {
+  sources = [
+    "wificonnect.c",
+  ]
+
+  include_dirs = [
+    "//base/iot_hardware/peripheral/interfaces/kits",
+    "//foundation/communication/wifi_lite/interfaces/wifiservice",
+  ]
+}

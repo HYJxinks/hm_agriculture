@@ -1,0 +1,9 @@
+static_library("kvstore") {
+  sources = [
+    "kvstore.c",
+  ]
+
+  include_dirs = [
+    "//base/iot_hardware/peripheral/interfaces/kits",
+  ]
+}
